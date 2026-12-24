@@ -1,0 +1,21 @@
+阴阳师结界突破助手 — 使用说明
+============================
+
+【运行】
+1. 解压整个 ZIP 到一个普通文件夹，不要从 ZIP 预览中直接运行。
+2. 打开 MuMu / 阴阳师并进入结界突破页面。
+3. 右键 YYSJieJieAuto.exe，选择“以管理员身份运行”。本程序需要管理员权限来操作已提权的游戏窗口。
+4. 按界面提示检测窗口并开始。
+
+【完整包内容】
+- YYSJieJieAuto.exe 和应用依赖文件。
+- .NET 6 Windows x64 runtime and MSVC x64 runtime DLLs are included; no separate runtime installation is needed.
+- Tesseract.dll 及 x64\ 下的 OCR 原生库。
+- tessdata\chi_sim.traineddata 与 eng.traineddata：中文界面及数字识别模型。
+- Mode999Config.json 与 HelpText.txt。
+- 形状识别模板已编译进 YYSJieJieAuto.dll，不需要单独下载。
+
+【注意】
+- Self-contained win-x64 release; only for Windows x64.
+- 不要单独移动或删除 exe 同目录下的 DLL、配置和 tessdata 文件夹。
+- 程序运行记录和个人配置可能写入程序目录或用户本地配置目录；对外分享只需发送此 ZIP。

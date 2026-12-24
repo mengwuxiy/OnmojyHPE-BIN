@@ -1,0 +1,58 @@
+{
+  "// 说明": "999模式延迟配置（单位：毫秒）。修改后重启程序生效。",
+
+  "// 窗口相关": "",
+  "windowResizeWaitMs": 250,
+  "windowInvalidWaitMs": 250,
+
+  "// 点击挑战后的结果轮询（屏幕一变就走，下面两个是上限不是等待时长）": "",
+  "challengePollMs": 250,
+  "challengeMainMenuConfirmMs": 2000,
+  "challengeResolveTimeoutMs": 12000,
+
+  "// 主页验证失败重试间隔": "",
+  "homeRetryWaitBaseMs": 400,
+  "homeRetryWaitJitterMs": 250,
+
+  "// 主页验证重试次数": "",
+  "homeRetryCount": 3,
+
+  "// 连续挑战失败停止阈值": "",
+  "consecutiveFailStopCount": 3,
+
+  "// 战斗状态停留上限（超过则按结算处理一次，防卡死）": "",
+  "battleStallTimeoutMs": 45000,
+
+  "// 战斗中但读不到左下角「自动」按钮的确认时长（超过按备战页/结算处理）": "",
+  "battleNoSkillBarConfirmMs": 2000,
+
+  "// 结算状态停留上限（超过试点一次挑战坐标，破空点循环）": "",
+  "rewardStallTimeoutMs": 10000,
+
+  "// 等待时长提示（达到 min 的等待报计划时长，之后每 interval 报剩余）": "",
+  "waitNoticeMinMs": 4000,
+  "waitNoticeIntervalMs": 5000,
+
+  "// 循环等待时间分布（90%/5%/5%）12-11 缩短打完后的延时": "",
+  "randomWaitNormalBaseMs": 700,
+  "randomWaitNormalJitterMs": 500,
+  "randomWaitLongBaseMs": 1500,
+  "randomWaitLongJitterMs": 2000,
+  "randomWaitShortBaseMs": 400,
+  "randomWaitShortJitterMs": 300,
+
+  "// 鼠标移动参数": "",
+  "mouseSliceDelayBaseMs": 8,
+  "mouseSliceDelayJitterMs": 28,
+  "mouseArrivalPauseBaseMs": 50,
+  "mouseArrivalPauseJitterMs": 120,
+  "mouseClickHoldBaseMs": 60,
+  "mouseClickHoldJitterMs": 80,
+  "mouseMinSlices": 2,
+  "mouseMaxSlices": 6,
+  "mouseMinHops": 2,
+  "mouseMaxHops": 5,
+
+  "// 开始按钮冷却时间": "",
+  "startCooldownMs": 900
+}
